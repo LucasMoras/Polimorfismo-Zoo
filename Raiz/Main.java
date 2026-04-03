@@ -7,7 +7,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class Main {
-    public static void main(String[] args) {
+    static void main() {
 
         List<Animal> animais = new ArrayList<>();
         animais.add(new PeixeBoi("Bob"));
